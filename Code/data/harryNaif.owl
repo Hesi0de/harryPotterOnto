@@ -1,0 +1,561 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://example.org/harryNaif.owl#"
+     xml:base="http://example.org/harryNaif.owl"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:harryNaif="http://example.org/harryNaif.owl#">
+    <owl:Ontology rdf:about="http://example.org/harryNaif.owl"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://example.org/harryNaif.owl#estCreature -->
+
+
+    <owl:DatatypeProperty rdf:about="http://example.org/harryNaif.owl#estCreature"/>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#estMagique -->
+
+
+    <owl:DatatypeProperty rdf:about="http://example.org/harryNaif.owl#estMagique"/>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#estNonMagique -->
+
+
+    <owl:DatatypeProperty rdf:about="http://example.org/harryNaif.owl#estNonMagique"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://example.org/harryNaif.owl#Personnage -->
+
+
+    <owl:Class rdf:about="http://example.org/harryNaif.owl#Personnage"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://example.org/harryNaif.owl#Albus -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harryNaif.owl#Albus">
+        <rdf:type rdf:resource="http://example.org/harryNaif.owl#Personnage"/>
+        <estCreature rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estCreature>
+        <estMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estMagique>
+        <estNonMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estNonMagique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#Draco -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harryNaif.owl#Draco">
+        <rdf:type rdf:resource="http://example.org/harryNaif.owl#Personnage"/>
+        <estCreature rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estCreature>
+        <estMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estMagique>
+        <estNonMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estNonMagique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#Dudley -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harryNaif.owl#Dudley">
+        <rdf:type rdf:resource="http://example.org/harryNaif.owl#Personnage"/>
+        <estCreature rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estCreature>
+        <estMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estMagique>
+        <estNonMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estNonMagique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#Fang -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harryNaif.owl#Fang">
+        <rdf:type rdf:resource="http://example.org/harryNaif.owl#Personnage"/>
+        <estCreature rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estCreature>
+        <estMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estMagique>
+        <estNonMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estNonMagique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#Figg -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harryNaif.owl#Figg">
+        <rdf:type rdf:resource="http://example.org/harryNaif.owl#Personnage"/>
+        <estCreature rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estCreature>
+        <estMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estMagique>
+        <estNonMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estNonMagique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#Filch -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harryNaif.owl#Filch">
+        <rdf:type rdf:resource="http://example.org/harryNaif.owl#Personnage"/>
+        <estCreature rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estCreature>
+        <estMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estMagique>
+        <estNonMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estNonMagique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#Firenze -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harryNaif.owl#Firenze">
+        <rdf:type rdf:resource="http://example.org/harryNaif.owl#Personnage"/>
+        <estCreature rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estCreature>
+        <estMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estMagique>
+        <estNonMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estNonMagique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#Flitwick -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harryNaif.owl#Flitwick">
+        <rdf:type rdf:resource="http://example.org/harryNaif.owl#Personnage"/>
+        <estCreature rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estCreature>
+        <estMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estMagique>
+        <estNonMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estNonMagique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#Fluffy -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harryNaif.owl#Fluffy">
+        <rdf:type rdf:resource="http://example.org/harryNaif.owl#Personnage"/>
+        <estCreature rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estCreature>
+        <estMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estMagique>
+        <estNonMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estNonMagique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#Fred -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harryNaif.owl#Fred">
+        <rdf:type rdf:resource="http://example.org/harryNaif.owl#Personnage"/>
+        <estCreature rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estCreature>
+        <estMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estMagique>
+        <estNonMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estNonMagique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#George -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harryNaif.owl#George">
+        <rdf:type rdf:resource="http://example.org/harryNaif.owl#Personnage"/>
+        <estCreature rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estCreature>
+        <estMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estMagique>
+        <estNonMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estNonMagique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#Griphook -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harryNaif.owl#Griphook">
+        <rdf:type rdf:resource="http://example.org/harryNaif.owl#Personnage"/>
+        <estCreature rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estCreature>
+        <estMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estMagique>
+        <estNonMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estNonMagique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#Hagrid -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harryNaif.owl#Hagrid">
+        <rdf:type rdf:resource="http://example.org/harryNaif.owl#Personnage"/>
+        <estCreature rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estCreature>
+        <estMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estMagique>
+        <estNonMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estNonMagique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#Harry -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harryNaif.owl#Harry">
+        <rdf:type rdf:resource="http://example.org/harryNaif.owl#Personnage"/>
+        <estCreature rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estCreature>
+        <estMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estMagique>
+        <estNonMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estNonMagique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#Hedwig -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harryNaif.owl#Hedwig">
+        <rdf:type rdf:resource="http://example.org/harryNaif.owl#Personnage"/>
+        <estCreature rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estCreature>
+        <estMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estMagique>
+        <estNonMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estNonMagique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#Hermione -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harryNaif.owl#Hermione">
+        <rdf:type rdf:resource="http://example.org/harryNaif.owl#Personnage"/>
+        <estCreature rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estCreature>
+        <estMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estMagique>
+        <estNonMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estNonMagique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#Hooch -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harryNaif.owl#Hooch">
+        <rdf:type rdf:resource="http://example.org/harryNaif.owl#Personnage"/>
+        <estCreature rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estCreature>
+        <estMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estMagique>
+        <estNonMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estNonMagique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#James -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harryNaif.owl#James">
+        <rdf:type rdf:resource="http://example.org/harryNaif.owl#Personnage"/>
+        <estCreature rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estCreature>
+        <estMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estMagique>
+        <estNonMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estNonMagique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#Lily -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harryNaif.owl#Lily">
+        <rdf:type rdf:resource="http://example.org/harryNaif.owl#Personnage"/>
+        <estCreature rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estCreature>
+        <estMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estMagique>
+        <estNonMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estNonMagique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#Marge -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harryNaif.owl#Marge">
+        <rdf:type rdf:resource="http://example.org/harryNaif.owl#Personnage"/>
+        <estCreature rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estCreature>
+        <estMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estMagique>
+        <estNonMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estNonMagique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#McGonagall -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harryNaif.owl#McGonagall">
+        <rdf:type rdf:resource="http://example.org/harryNaif.owl#Personnage"/>
+        <estCreature rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estCreature>
+        <estMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estMagique>
+        <estNonMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estNonMagique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#Mrs._Norris -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harryNaif.owl#Mrs._Norris">
+        <rdf:type rdf:resource="http://example.org/harryNaif.owl#Personnage"/>
+        <estCreature rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estCreature>
+        <estMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estMagique>
+        <estNonMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estNonMagique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#Nearly_Headless_Nick -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harryNaif.owl#Nearly_Headless_Nick">
+        <rdf:type rdf:resource="http://example.org/harryNaif.owl#Personnage"/>
+        <estCreature rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estCreature>
+        <estMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estMagique>
+        <estNonMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estNonMagique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#Neville -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harryNaif.owl#Neville">
+        <rdf:type rdf:resource="http://example.org/harryNaif.owl#Personnage"/>
+        <estCreature rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estCreature>
+        <estMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estMagique>
+        <estNonMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estNonMagique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#Norbert -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harryNaif.owl#Norbert">
+        <rdf:type rdf:resource="http://example.org/harryNaif.owl#Personnage"/>
+        <estCreature rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estCreature>
+        <estMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estMagique>
+        <estNonMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estNonMagique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#Ollivander -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harryNaif.owl#Ollivander">
+        <rdf:type rdf:resource="http://example.org/harryNaif.owl#Personnage"/>
+        <estCreature rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estCreature>
+        <estMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estMagique>
+        <estNonMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estNonMagique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#Peeves -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harryNaif.owl#Peeves">
+        <rdf:type rdf:resource="http://example.org/harryNaif.owl#Personnage"/>
+        <estCreature rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estCreature>
+        <estMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estMagique>
+        <estNonMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estNonMagique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#Percy -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harryNaif.owl#Percy">
+        <rdf:type rdf:resource="http://example.org/harryNaif.owl#Personnage"/>
+        <estCreature rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estCreature>
+        <estMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estMagique>
+        <estNonMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estNonMagique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#Petunia -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harryNaif.owl#Petunia">
+        <rdf:type rdf:resource="http://example.org/harryNaif.owl#Personnage"/>
+        <estCreature rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estCreature>
+        <estMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estMagique>
+        <estNonMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estNonMagique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#Pomfrey -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harryNaif.owl#Pomfrey">
+        <rdf:type rdf:resource="http://example.org/harryNaif.owl#Personnage"/>
+        <estCreature rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estCreature>
+        <estMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estMagique>
+        <estNonMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estNonMagique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#Quirrell -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harryNaif.owl#Quirrell">
+        <rdf:type rdf:resource="http://example.org/harryNaif.owl#Personnage"/>
+        <estCreature rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estCreature>
+        <estMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estMagique>
+        <estNonMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estNonMagique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#Ron -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harryNaif.owl#Ron">
+        <rdf:type rdf:resource="http://example.org/harryNaif.owl#Personnage"/>
+        <estCreature rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estCreature>
+        <estMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estMagique>
+        <estNonMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estNonMagique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#Scabbers -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harryNaif.owl#Scabbers">
+        <rdf:type rdf:resource="http://example.org/harryNaif.owl#Personnage"/>
+        <estCreature rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estCreature>
+        <estMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estMagique>
+        <estNonMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estNonMagique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#Seamus -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harryNaif.owl#Seamus">
+        <rdf:type rdf:resource="http://example.org/harryNaif.owl#Personnage"/>
+        <estCreature rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estCreature>
+        <estMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estMagique>
+        <estNonMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estNonMagique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#Sirius -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harryNaif.owl#Sirius">
+        <rdf:type rdf:resource="http://example.org/harryNaif.owl#Personnage"/>
+        <estCreature rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estCreature>
+        <estMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estMagique>
+        <estNonMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estNonMagique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#Snape -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harryNaif.owl#Snape">
+        <rdf:type rdf:resource="http://example.org/harryNaif.owl#Personnage"/>
+        <estCreature rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estCreature>
+        <estMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estMagique>
+        <estNonMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estNonMagique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#Sprout -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harryNaif.owl#Sprout">
+        <rdf:type rdf:resource="http://example.org/harryNaif.owl#Personnage"/>
+        <estCreature rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estCreature>
+        <estMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estMagique>
+        <estNonMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estNonMagique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#Vernon -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harryNaif.owl#Vernon">
+        <rdf:type rdf:resource="http://example.org/harryNaif.owl#Personnage"/>
+        <estCreature rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estCreature>
+        <estMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estMagique>
+        <estNonMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estNonMagique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#Voldemort -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harryNaif.owl#Voldemort">
+        <rdf:type rdf:resource="http://example.org/harryNaif.owl#Personnage"/>
+        <estCreature rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estCreature>
+        <estMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estMagique>
+        <estNonMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estNonMagique>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harryNaif.owl#Wood -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harryNaif.owl#Wood">
+        <rdf:type rdf:resource="http://example.org/harryNaif.owl#Personnage"/>
+        <estCreature rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estCreature>
+        <estMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estMagique>
+        <estNonMagique rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estNonMagique>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 5.1.19.2021-07-31T19:16:32Z) https://github.com/owlcs/owlapi/ -->
+
+

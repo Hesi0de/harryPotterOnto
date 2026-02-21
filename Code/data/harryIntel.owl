@@ -1,0 +1,465 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://example.org/harry.owl#"
+     xml:base="http://example.org/harry.owl"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="http://example.org/harry.owl"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://example.org/harry.owl#Magique -->
+
+
+    <owl:Class rdf:about="http://example.org/harry.owl#Magique">
+        <rdfs:subClassOf rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/harry.owl#NonMagique -->
+
+
+    <owl:Class rdf:about="http://example.org/harry.owl#NonMagique">
+        <rdfs:subClassOf rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:Class>
+    
+
+
+    <!-- http://example.org/harry.owl#Personnage -->
+
+
+    <owl:Class rdf:about="http://example.org/harry.owl#Personnage"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://example.org/harry.owl#Albus -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harry.owl#Albus">
+        <rdf:type rdf:resource="http://example.org/harry.owl#Magique"/>
+        <rdf:type rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harry.owl#Draco -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harry.owl#Draco">
+        <rdf:type rdf:resource="http://example.org/harry.owl#Magique"/>
+        <rdf:type rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harry.owl#Dudley -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harry.owl#Dudley">
+        <rdf:type rdf:resource="http://example.org/harry.owl#NonMagique"/>
+        <rdf:type rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harry.owl#Fang -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harry.owl#Fang">
+        <rdf:type rdf:resource="http://example.org/harry.owl#NonMagique"/>
+        <rdf:type rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harry.owl#Figg -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harry.owl#Figg">
+        <rdf:type rdf:resource="http://example.org/harry.owl#NonMagique"/>
+        <rdf:type rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harry.owl#Filch -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harry.owl#Filch">
+        <rdf:type rdf:resource="http://example.org/harry.owl#Magique"/>
+        <rdf:type rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harry.owl#Firenze -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harry.owl#Firenze">
+        <rdf:type rdf:resource="http://example.org/harry.owl#NonMagique"/>
+        <rdf:type rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harry.owl#Flitwick -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harry.owl#Flitwick">
+        <rdf:type rdf:resource="http://example.org/harry.owl#Magique"/>
+        <rdf:type rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harry.owl#Fluffy -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harry.owl#Fluffy">
+        <rdf:type rdf:resource="http://example.org/harry.owl#NonMagique"/>
+        <rdf:type rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harry.owl#Fred -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harry.owl#Fred">
+        <rdf:type rdf:resource="http://example.org/harry.owl#Magique"/>
+        <rdf:type rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harry.owl#George -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harry.owl#George">
+        <rdf:type rdf:resource="http://example.org/harry.owl#Magique"/>
+        <rdf:type rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harry.owl#Griphook -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harry.owl#Griphook">
+        <rdf:type rdf:resource="http://example.org/harry.owl#NonMagique"/>
+        <rdf:type rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harry.owl#Hagrid -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harry.owl#Hagrid">
+        <rdf:type rdf:resource="http://example.org/harry.owl#Magique"/>
+        <rdf:type rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harry.owl#Harry -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harry.owl#Harry">
+        <rdf:type rdf:resource="http://example.org/harry.owl#Magique"/>
+        <rdf:type rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harry.owl#Hedwig -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harry.owl#Hedwig">
+        <rdf:type rdf:resource="http://example.org/harry.owl#Magique"/>
+        <rdf:type rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harry.owl#Hermione -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harry.owl#Hermione">
+        <rdf:type rdf:resource="http://example.org/harry.owl#Magique"/>
+        <rdf:type rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harry.owl#Hooch -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harry.owl#Hooch">
+        <rdf:type rdf:resource="http://example.org/harry.owl#Magique"/>
+        <rdf:type rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harry.owl#James -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harry.owl#James">
+        <rdf:type rdf:resource="http://example.org/harry.owl#Magique"/>
+        <rdf:type rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harry.owl#Lily -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harry.owl#Lily">
+        <rdf:type rdf:resource="http://example.org/harry.owl#Magique"/>
+        <rdf:type rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harry.owl#Marge -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harry.owl#Marge">
+        <rdf:type rdf:resource="http://example.org/harry.owl#NonMagique"/>
+        <rdf:type rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harry.owl#McGonagall -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harry.owl#McGonagall">
+        <rdf:type rdf:resource="http://example.org/harry.owl#Magique"/>
+        <rdf:type rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harry.owl#Mrs._Norris -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harry.owl#Mrs._Norris">
+        <rdf:type rdf:resource="http://example.org/harry.owl#NonMagique"/>
+        <rdf:type rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harry.owl#Nearly_Headless_Nick -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harry.owl#Nearly_Headless_Nick">
+        <rdf:type rdf:resource="http://example.org/harry.owl#Magique"/>
+        <rdf:type rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harry.owl#Neville -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harry.owl#Neville">
+        <rdf:type rdf:resource="http://example.org/harry.owl#Magique"/>
+        <rdf:type rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harry.owl#Norbert -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harry.owl#Norbert">
+        <rdf:type rdf:resource="http://example.org/harry.owl#NonMagique"/>
+        <rdf:type rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harry.owl#Ollivander -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harry.owl#Ollivander">
+        <rdf:type rdf:resource="http://example.org/harry.owl#NonMagique"/>
+        <rdf:type rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harry.owl#Peeves -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harry.owl#Peeves">
+        <rdf:type rdf:resource="http://example.org/harry.owl#Magique"/>
+        <rdf:type rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harry.owl#Percy -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harry.owl#Percy">
+        <rdf:type rdf:resource="http://example.org/harry.owl#Magique"/>
+        <rdf:type rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harry.owl#Petunia -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harry.owl#Petunia">
+        <rdf:type rdf:resource="http://example.org/harry.owl#NonMagique"/>
+        <rdf:type rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harry.owl#Pomfrey -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harry.owl#Pomfrey">
+        <rdf:type rdf:resource="http://example.org/harry.owl#NonMagique"/>
+        <rdf:type rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harry.owl#Quirrell -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harry.owl#Quirrell">
+        <rdf:type rdf:resource="http://example.org/harry.owl#Magique"/>
+        <rdf:type rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harry.owl#Ron -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harry.owl#Ron">
+        <rdf:type rdf:resource="http://example.org/harry.owl#Magique"/>
+        <rdf:type rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harry.owl#Scabbers -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harry.owl#Scabbers">
+        <rdf:type rdf:resource="http://example.org/harry.owl#NonMagique"/>
+        <rdf:type rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harry.owl#Seamus -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harry.owl#Seamus">
+        <rdf:type rdf:resource="http://example.org/harry.owl#Magique"/>
+        <rdf:type rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harry.owl#Sirius -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harry.owl#Sirius">
+        <rdf:type rdf:resource="http://example.org/harry.owl#NonMagique"/>
+        <rdf:type rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harry.owl#Snape -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harry.owl#Snape">
+        <rdf:type rdf:resource="http://example.org/harry.owl#Magique"/>
+        <rdf:type rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harry.owl#Sprout -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harry.owl#Sprout">
+        <rdf:type rdf:resource="http://example.org/harry.owl#Magique"/>
+        <rdf:type rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harry.owl#Vernon -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harry.owl#Vernon">
+        <rdf:type rdf:resource="http://example.org/harry.owl#NonMagique"/>
+        <rdf:type rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harry.owl#Voldemort -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harry.owl#Voldemort">
+        <rdf:type rdf:resource="http://example.org/harry.owl#NonMagique"/>
+        <rdf:type rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/harry.owl#Wood -->
+
+
+    <owl:NamedIndividual rdf:about="http://example.org/harry.owl#Wood">
+        <rdf:type rdf:resource="http://example.org/harry.owl#Magique"/>
+        <rdf:type rdf:resource="http://example.org/harry.owl#Personnage"/>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 5.1.19.2021-07-31T19:16:32Z) https://github.com/owlcs/owlapi/ -->
+
+

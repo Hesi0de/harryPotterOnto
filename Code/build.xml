@@ -1,0 +1,83 @@
+<?xml version="1.0"?>
+<project name="ApprocheNaive" default="jar" basedir=".">
+  
+  <!-- Variables -->
+  <property name="src.dir"     value="src"/>
+  <property name="build.dir"   value="build/classes"/>
+  <property name="dist.dir"    value="dist"/>
+  <property name="main.class"  value="DetectionMagie"/>
+  <property name="lib.dir"     value="lib"/>
+  <property name="srcNaif.dir" value="srcNaif"/>
+
+  <!-- Création des dossiers -->
+  <target name="init">
+    <mkdir dir="${build.dir}"/>
+    <mkdir dir="${dist.dir}"/>
+  </target>
+
+  <!-- Compilation -->
+  <target name="compile" depends="init">
+  <javac destdir="${build.dir}" includeantruntime="false">
+    <src path="${src.dir}"/>
+    <src path="${srcNaif.dir}"/>
+    <classpath>
+      <fileset dir="${lib.dir}">
+        <include name="*.jar"/>
+      </fileset>
+    </classpath>
+  </javac>
+</target>
+
+  <!-- Création du manifest -->
+    <target name="manifest">
+    <mkdir dir="${dist.dir}"/>
+    <echo file="${dist.dir}/MANIFEST.MF" append="false">Manifest-Version: 1.0
+Main-Class: ${main.class}
+Class-Path: lib/gate.jar lib/gate-core.jar lib/jdom.jar lib/xercesImpl.jar lib/owlapi-distribution-5.1.19.jar <lib/>
+
+</echo>
+  </target>
+
+
+  <!-- Création du JAR exécutable -->
+  <target name="jar" depends="compile,manifest">
+  <jar destfile="${dist.dir}/DetectionMagieNaive.jar"
+       basedir="${build.dir}"
+       manifest="${dist.dir}/MANIFEST.MF"/>
+  <echo>✅ JAR créé dans ${dist.dir}/DetectionMagieNaive.jar</echo>
+</target>
+
+<!-- Lancement du programme -->
+  <target name="run" depends="jar">
+  <java jar="${dist.dir}/DetectionMagieNaive.jar" fork="true"/>
+</target>
+
+<target name="runIntel" depends="compile">
+  <java classname="${main.class}" fork="true">
+    <classpath>
+      <pathelement path="${build.dir}"/>
+      <fileset dir="${lib.dir}">
+        <include name="*.jar"/>
+      </fileset>
+    </classpath>
+  </java>
+</target>
+
+<target name="runNaif" depends="compile">
+  <java classname="DetectionMagieNaive" fork="true">
+    <classpath>
+      <pathelement path="${build.dir}"/>
+      <fileset dir="${lib.dir}">
+        <include name="*.jar"/>
+      </fileset>
+    </classpath>
+  </java>
+</target>
+
+
+  <!-- Nettoyage -->
+  <target name="clean">
+    <delete dir="${build.dir}"/>
+    <delete dir="${dist.dir}"/>
+  </target>
+</project>
